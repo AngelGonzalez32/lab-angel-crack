@@ -1,0 +1,75 @@
+body{
+    font-family: Arial, sans-serif  ;
+    color: #1f1f1f;
+
+}
+.logo{
+  text-align: center;
+}
+footer{
+    background-color: #F3F5F6 ;
+}
+.fondo{
+
+background-image: url(imagenes_colegio/campus.png);
+background-repeat: no-repeat;
+background-position: right;
+background-size: cover;
+justify-content: right;
+
+}
+b{
+    color: blue;}
+
+.boton{background-color: blue;
+color: white;
+object-position: left;}
+a{
+    text-decoration: none;
+}
+.izquierda{
+    text-align: right;
+    
+}
+.derecha{
+    text-align: left;
+    
+}
+.botones{
+    text-align: right;
+}
+.buscador{
+   
+    text-align: center;
+    
+
+}
+.texto{
+    text-align: center;
+}
+.datos{
+    text-align: right;
+    background-color: white;
+    background-size: contain;
+    
+   
+    
+    
+}
+.fondo{
+    background-image: url(imagenes_colegio/campus.png);
+    background-position: left;
+   
+   
+}
+.boton1{
+    width: 30px;
+    right: 30px;
+}
+
+.telefono{
+    text-align: left;
+}
+.descargas{
+    text-align: left;
+}
